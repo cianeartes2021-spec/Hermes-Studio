@@ -50,6 +50,8 @@
     "recharts": "^3.7.0",
     "remark-breaks": "^4.0.0",
     "remark-gfm": "^4.0.1",
+    "katex": "^0.16.0",
+    "rehype-katex": "^7.0.0",
     "remark-math": "^6.0.0",
     "shiki": "^3.21.0",
     "tailwind-merge": "^3.4.0",
